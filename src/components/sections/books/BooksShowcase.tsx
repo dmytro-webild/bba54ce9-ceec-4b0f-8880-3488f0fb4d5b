@@ -19,6 +19,9 @@ export type BookItem = {
   highlights: string[];
   formats: string[];
   purchaseUrl?: string;
+  purchaseLabel?: string;
+  secondaryUrl?: string;
+  secondaryLabel?: string;
 };
 
 type BooksShowcaseProps = {
@@ -36,21 +39,24 @@ type BooksShowcaseProps = {
 
 const DEFAULT_BOOKS: BookItem[] = [
   {
-    id: "impact-mindset",
-    title: "The Impact Mindset",
-    subtitle: "Leading with Authenticity in a Noisy World",
-    badge: "Bestseller & Core Keynote Guide",
+    id: "finding-my-brother",
+    title: "Finding My Brother",
+    subtitle: "Family, Secrets, and the Courage to Seek the Truth",
+    badge: "Featured Novel & Keynote",
     description:
-      "In an era of endless noise, true leadership demands clarity, depth, and unwavering authenticity. Marcus Lee Stephenson delivers a transformative framework for emerging and executive leaders to build authentic authority, master strategic media presence, and lead high-performing teams.",
-    coverImage: "https://img.b2bpic.net/free-photo/top-view-book-old-wooden-plank-background-vintage-effect-style-pictures_1253-964.jpg",
-    coverAlt: "Top view of book on old wooden plank background. Vintage effect style pictures.",
+      "Set in rural East Texas, Finding My Brother is a family mystery inspired by Marcus Lee Stephenson’s Greenville roots. The novel asks a question that feels personal long after the last page: What happens when the truth you’re searching for changes how you see the people you love?\n\nIn his companion keynote, Marcus draws on the novel and his own East Texas upbringing to explore how family stories shape our identity, why some truths are hard to talk about, and what it takes to start those conversations. Through storytelling and reflection, he invites audiences to consider which stories they’ve inherited and which ones they want to pass on.",
+    coverImage: "https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796334937318-k6qu42cc.png",
+    coverAlt: "Finding My Brother: Family, Secrets, and the Courage to Seek the Truth by Marcus Lee Stephenson",
     highlights: [
-      "Mastering Authentic Executive Presence",
-      "Strategic Public Speaking & Media Leadership",
-      "Cultivating High-Trust Organizational Cultures"
+      "Recognize how family stories and silences shape what we believe about ourselves.",
+      "Approach difficult conversations with curiosity, honesty, and compassion.",
+      "Consider how discovering the truth can change our understanding of family and belonging."
     ],
-    formats: ["Hardcover", "Audiobook", "Kindle / eBook"],
-    purchaseUrl: "/#contact-form-portrait"
+    formats: ["Hardcover", "Paperback", "Audiobook", "eBook"],
+    purchaseUrl: "https://www.barnesandnoble.com/w/finding-my-brother-marcus-lee-stephenson/1150792787?ean=9798182516884",
+    purchaseLabel: "Explore the Book",
+    secondaryUrl: "/#contact-form-portrait",
+    secondaryLabel: "Book Marcus to Speak"
   },
   {
     id: "media-by-design",
@@ -67,7 +73,8 @@ const DEFAULT_BOOKS: BookItem[] = [
       "Scaling Digital Content into Cultural Influence"
     ],
     formats: ["Hardcover", "Paperback", "Digital Edition"],
-    purchaseUrl: "/#contact-form-portrait"
+    purchaseUrl: "/#contact-form-portrait",
+    purchaseLabel: "Order Book / Info"
   },
   {
     id: "voices-of-influence",
@@ -84,7 +91,8 @@ const DEFAULT_BOOKS: BookItem[] = [
       "Building a Sustainable Personal & Brand Legacy"
     ],
     formats: ["Hardcover", "Audiobook", "Signed Collector's Edition"],
-    purchaseUrl: "/#contact-form-portrait"
+    purchaseUrl: "/#contact-form-portrait",
+    purchaseLabel: "Order Book / Info"
   }
 ];
 
@@ -175,9 +183,11 @@ export default function BooksShowcase({
                     {book.subtitle}
                   </p>
 
-                  <p className="text-[length:var(--text-body)] leading-relaxed text-foreground/90 mb-6">
-                    {book.description}
-                  </p>
+                  <div className="mb-6 space-y-3 text-[length:var(--text-body)] leading-relaxed text-foreground/90">
+                    {book.description.split("\n\n").map((para, pIdx) => (
+                      <p key={pIdx}>{para}</p>
+                    ))}
+                  </div>
 
                   {/* Key Highlights */}
                   {book.highlights.length > 0 && (
@@ -185,10 +195,10 @@ export default function BooksShowcase({
                       <p className="text-[length:var(--text-label)] font-semibold uppercase tracking-wider text-muted-foreground mb-2">
                         Key Takeaways:
                       </p>
-                      <ul className="flex flex-col gap-1.5">
+                      <ul className="flex flex-col gap-2">
                         {book.highlights.map((item, idx) => (
-                          <li key={idx} className="flex items-center gap-2 text-[length:var(--text-small)] text-foreground/80">
-                            <span className="size-1.5 rounded-full bg-accent shrink-0" />
+                          <li key={idx} className="flex items-start gap-2.5 text-[length:var(--text-small)] text-foreground/90">
+                            <span className="size-1.5 rounded-full bg-accent mt-2 shrink-0" />
                             <span>{item}</span>
                           </li>
                         ))}
@@ -212,16 +222,24 @@ export default function BooksShowcase({
                       ))}
                     </div>
 
-                    {book.purchaseUrl && (
-                      <div className="shrink-0">
+                    <div className="flex flex-wrap items-center gap-3 shrink-0">
+                      {book.purchaseUrl && (
                         <CharacterStaggerButton
                           unstyled
-                          text="Order Book / Info"
+                          text={book.purchaseLabel || "Explore the Book"}
                           href={book.purchaseUrl}
                           className="btn-primary"
                         />
-                      </div>
-                    )}
+                      )}
+                      {book.secondaryUrl && (
+                        <a
+                          href={book.secondaryUrl}
+                          className="btn-secondary text-[length:var(--text-small)] font-medium inline-flex items-center gap-1.5"
+                        >
+                          <span>{book.secondaryLabel || "Book Marcus to Speak"}</span>
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               </motion.article>
