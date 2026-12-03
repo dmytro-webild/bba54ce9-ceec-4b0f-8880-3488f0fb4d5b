@@ -190,7 +190,7 @@ const NavbarMonogramSilver = ({
                         {String(i + 1).padStart(2, "0")}
                       </p>
                       <div className="-mb-[0.12em] -ml-[0.12em] w-fit max-w-full pl-[0.12em] text-[length:clamp(2.75rem,9vw,6.5rem)]">
-                        <div className="relative -ml-[0.12em] overflow-hidden pb-[0.16em] pl-[0.12em] [overflow-wrap:anywhere]">
+                        <div className="relative -ml-[0.12em] overflow-hidden pb-[0.16em] pl-[0.12em] [overflow-wrap:break-word]">
                           <p
                             className={cn(
                               "text-[length:clamp(2.75rem,9vw,6.5rem)] uppercase leading-[0.92] transition-[opacity,translate] duration-500 ease-[cubic-bezier(0.65,0.05,0,1)] group-hover:-translate-y-full group-hover:opacity-0 group-focus-visible:-translate-y-full group-focus-visible:opacity-0",

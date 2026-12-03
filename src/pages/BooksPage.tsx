@@ -4,6 +4,7 @@ import ContactFormPortrait from "@/components/sections/contact/ContactFormPortra
 import FaqTwoVoiceAccordion from "@/components/sections/faq/FaqTwoVoiceAccordion";
 import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 export default function BooksPage() {
   return (
@@ -22,7 +23,7 @@ export default function BooksPage() {
           <JetexTitle heavy="BOOKS BY" serif="Marcus Lee Stephenson" align="center" className="text-[length:calc(var(--text-display)*1.1)]" />
 
           <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[58ch] text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
-            Explore written works, executive frameworks, and industry guides by Marcus Lee Stephenson crafted for leaders, creators, and media innovators.
+            {formatStephenson("Explore written works, executive frameworks, and industry guides by Marcus Lee Stephenson crafted for leaders, creators, and media innovators.")}
           </p>
         </div>
       </section>

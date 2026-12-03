@@ -5,6 +5,7 @@ import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import CharacterStaggerButton from "@/components/library/osmo/buttons/CharacterStaggerButton";
 import Media from "@/components/kit/Media";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -123,7 +124,7 @@ export default function BooksShowcase({
           <JetexTitle heavy={titleHeavy} serif={titleSerif} align="center" className="text-[length:var(--text-display)]" />
           {description && (
             <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[54ch] text-[length:var(--text-body)] text-muted-foreground">
-              {description}
+              {formatStephenson(description)}
             </p>
           )}
         </div>
@@ -185,7 +186,7 @@ export default function BooksShowcase({
 
                   <div className="mb-6 space-y-3 text-[length:var(--text-body)] leading-relaxed text-foreground/90">
                     {book.description.split("\n\n").map((para, pIdx) => (
-                      <p key={pIdx}>{para}</p>
+                      <p key={pIdx}>{formatStephenson(para)}</p>
                     ))}
                   </div>
 
@@ -260,7 +261,7 @@ export default function BooksShowcase({
             </ColorBlockReveal>
 
             <p className="mx-auto max-w-[60ch] text-[length:var(--text-body)] text-muted-foreground mb-6">
-              {bulkDescription}
+              {formatStephenson(bulkDescription)}
             </p>
 
             {bulkButtonText && bulkButtonHref && (

@@ -4,6 +4,7 @@ import type { ComponentProps } from "react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -27,7 +28,7 @@ const JetexTitle = ({ heavy, serif, serifFirst = false, as = "h2", align = "left
   if (serifFirst) lines.reverse();
   if (!lines.length) return null;
   return (
-    <Tag className={cn("flex flex-col text-[length:var(--text-h1)] leading-[0.9] [overflow-wrap:anywhere]", align === "center" ? "items-center text-center" : "items-start text-left", className)}>
+    <Tag className={cn("flex flex-col text-[length:var(--text-h1)] leading-[0.9] [overflow-wrap:break-word] break-keep", align === "center" ? "items-center text-center" : "items-start text-left", className)}>
       {lines.map((line, i) => (
         <ColorBlockReveal
           key={i}
@@ -39,7 +40,7 @@ const JetexTitle = ({ heavy, serif, serifFirst = false, as = "h2", align = "left
           className="w-fit max-w-full"
           contentClassName={cn("block pb-[0.06em]", line.serif && "font-serif font-normal uppercase tracking-[-0.01em] [font-stretch:100%]")}
         >
-          <div className={line.serif ? "opacity-75" : undefined}>{line.text}</div>
+          <div className={line.serif ? "opacity-75" : undefined}>{formatStephenson(line.text)}</div>
         </ColorBlockReveal>
       ))}
     </Tag>

@@ -5,6 +5,7 @@ import { twMerge } from "tailwind-merge";
 import JetexTitle from "@/components/kit/JetexTitle";
 import { useKitMotion, usePreloadImages } from "@/components/kit/kitMotion";
 import Media from "@/components/kit/Media";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -92,7 +93,7 @@ const SocialProofPressCollage = ({
             </div>
           )}
           <JetexTitle heavy={titleHeavy} serif={titleSerif} />
-          {text && <p className="max-w-[30rem] text-[length:var(--text-body-lg)] leading-[1.35] opacity-80">{text}</p>}
+          {text && <p className="max-w-[30rem] text-[length:var(--text-body-lg)] leading-[1.35] opacity-80">{formatStephenson(text)}</p>}
           {buttonText && (
             <a href={buttonHref} className="btn-primary">
               <p className="btn-label">{buttonText}</p>
@@ -141,7 +142,7 @@ const SocialProofPressCollage = ({
               />
             </svg>
             <JetexTitle heavy={partnersHeavy} serif={partnersSerif} className="relative text-[length:var(--text-h2)]" />
-            {partnersText && <p className="relative max-w-[22rem] text-[length:var(--text-body)] leading-[1.4] opacity-80">{partnersText}</p>}
+            {partnersText && <p className="relative max-w-[22rem] text-[length:var(--text-body)] leading-[1.4] opacity-80">{formatStephenson(partnersText)}</p>}
           </div>
           {run.length > 0 && (
             <div className="relative mt-[clamp(2.5rem,5vw,4rem)] overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">

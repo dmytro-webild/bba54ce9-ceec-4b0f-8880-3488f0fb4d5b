@@ -145,7 +145,7 @@ const TestimonialFanStack = ({ monogram, heavyTitle = "Trusted", serifTitle = "B
               transition={{ duration: kit.fast, ease: kit.ease }}
               className="flex flex-col items-center gap-[clamp(1rem,2vw,1.5rem)]"
             >
-              <blockquote className="text-balance font-serif text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.01em] [overflow-wrap:anywhere]">
+              <blockquote className="text-balance font-serif text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.01em] [overflow-wrap:break-word]">
                 <p>{current.quote}</p>
               </blockquote>
               <figcaption className="flex flex-col items-center gap-1">

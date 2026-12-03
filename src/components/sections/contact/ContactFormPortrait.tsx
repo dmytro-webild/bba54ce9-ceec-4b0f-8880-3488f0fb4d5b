@@ -4,6 +4,7 @@ import { twMerge } from "tailwind-merge";
 import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import { useSiteForm } from "@/components/kit/submitForm";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -101,7 +102,7 @@ const ContactFormPortrait = ({
               </button>
               {form.sent && (
                 <p role="status" className="text-[length:var(--text-small)] text-secondary-foreground/70">
-                  {successText}
+                  {formatStephenson(successText)}
                 </p>
               )}
             </div>
@@ -112,8 +113,8 @@ const ContactFormPortrait = ({
           <ColorBlockReveal src={imageSrc} alt={imageAlt ?? name ?? ""} direction="right" colorClassName="bg-current" className="absolute inset-0" />
           {(name || role) && (
             <div className="absolute bottom-0 right-0 flex max-w-[85%] flex-col items-end gap-0.5 rounded-tl-[var(--radius-image)] bg-deep text-deep-foreground px-[clamp(0.75rem,1.4vw,1.125rem)] py-[clamp(0.5rem,1vw,0.75rem)] text-right">
-              {name && <p className="text-[length:var(--text-small)] font-extrabold uppercase leading-[1.1] [font-stretch:80%] [overflow-wrap:anywhere]">{name}</p>}
-              {role && <p className="text-[length:var(--text-label)] uppercase leading-[1.2] tracking-[var(--label-tracking)] text-deep-foreground/60 [overflow-wrap:anywhere]">{role}</p>}
+              {name && <p className="text-[length:var(--text-small)] font-extrabold uppercase leading-[1.1] [font-stretch:80%] [overflow-wrap:break-word]">{formatStephenson(name)}</p>}
+              {role && <p className="text-[length:var(--text-label)] uppercase leading-[1.2] tracking-[var(--label-tracking)] text-deep-foreground/60 [overflow-wrap:break-word]">{formatStephenson(role)}</p>}
             </div>
           )}
         </div>
