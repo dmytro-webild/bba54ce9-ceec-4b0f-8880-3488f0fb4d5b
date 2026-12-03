@@ -63,6 +63,8 @@ export default function BooksPage() {
       {/* Contact Section */}
       <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-section="contact">
         <ContactFormPortrait
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
+          imageAlt="Marcus Lee Stephenson"
           heavyTitle="Book & Speaking"
           serifTitle="Inquiries"
           fields={[

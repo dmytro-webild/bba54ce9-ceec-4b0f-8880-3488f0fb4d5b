@@ -39,8 +39,8 @@ export default function HomePage() {
             text: "Explore Books",
             href: "/books"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/stylish-empty-desk-high-end-loft-apartment-workspace_482257-120187.jpg"
-          imageAlt="modern office desk with laptop"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
+          imageAlt="Marcus Lee Stephenson"
           marquee={[
             "For others, speaking is a lecture",
             "For us, it is a movement"
@@ -242,6 +242,8 @@ export default function HomePage() {
 
       <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact-form-portrait">
         <ContactFormPortrait
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
+          imageAlt="Marcus Lee Stephenson"
           heavyTitle="Booking"
           serifTitle="Inquiries"
           fields={[

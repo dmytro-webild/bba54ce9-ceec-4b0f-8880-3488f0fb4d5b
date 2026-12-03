@@ -33,8 +33,8 @@ const SIGNATURE =
 const FooterTabPanel = ({
   titleHeavy = "A legacy",
   titleSerif = "in motion.",
-  imageSrc = "https://images.pexels.com/photos/15881359/pexels-photo-15881359.jpeg?auto=compress&cs=tinysrgb&w=800",
-  imageAlt = "Portrait of the founder",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png",
+  imageAlt = "Marcus Lee Stephenson",
   pagesTitle = "Pages",
   pages = [{ label: "Home", href: "#" }, { label: "The journey", href: "#" }, { label: "Press", href: "#" }, { label: "Enquiries", href: "#" }],
   socialsTitle = "Follow",
