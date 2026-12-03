@@ -42,8 +42,8 @@ const DEFAULT_BOOKS: BookItem[] = [
     badge: "Bestseller & Core Keynote Guide",
     description:
       "In an era of endless noise, true leadership demands clarity, depth, and unwavering authenticity. Marcus Lee Stephenson delivers a transformative framework for emerging and executive leaders to build authentic authority, master strategic media presence, and lead high-performing teams.",
-    coverImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
-    coverAlt: "The Impact Mindset book cover by Marcus Lee Stephenson",
+    coverImage: "https://img.b2bpic.net/free-photo/top-view-book-old-wooden-plank-background-vintage-effect-style-pictures_1253-964.jpg",
+    coverAlt: "Top view of book on old wooden plank background. Vintage effect style pictures.",
     highlights: [
       "Mastering Authentic Executive Presence",
       "Strategic Public Speaking & Media Leadership",
@@ -59,8 +59,8 @@ const DEFAULT_BOOKS: BookItem[] = [
     badge: "Industry Favorite",
     description:
       "Inside the playbook of modern media creation. Marcus shares battle-tested storytelling strategies and broadcasting frameworks to help creators, podcast hosts, and visionary brands capture attention and build dedicated movements.",
-    coverImage: "photo://modern book cover media design typography dark elegance",
-    coverAlt: "Media by Design book cover by Marcus Lee Stephenson",
+    coverImage: "https://img.b2bpic.net/free-vector/abstract-poster-template-set-with-gradient-circles_354956-1231.jpg",
+    coverAlt: "Abstract poster template set with gradient circles",
     highlights: [
       "High-Impact Audio & Video Production Frameworks",
       "Audience Retention & Community Building",
@@ -76,8 +76,8 @@ const DEFAULT_BOOKS: BookItem[] = [
     badge: "New Release",
     description:
       "A curated compilation of pivotal lessons, strategic breakthroughs, and candid reflections distilled from over 150+ high-profile interviews with world-class CEOs, founders, and media pioneers hosted by Marcus Lee Stephenson.",
-    coverImage: "photo://minimalist elegant black book cover design typography gold",
-    coverAlt: "Voices of Influence book cover by Marcus Lee Stephenson",
+    coverImage: "https://img.b2bpic.net/free-vector/quote-card-black-background_53876-116051.jpg",
+    coverAlt: "Quote card on black background",
     highlights: [
       "Key Lessons from 150+ Top Industry Leaders",
       "Navigating Critical Strategic Crossroads",
