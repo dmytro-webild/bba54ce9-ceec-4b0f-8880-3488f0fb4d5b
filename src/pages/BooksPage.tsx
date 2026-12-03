@@ -46,7 +46,7 @@ export default function BooksPage() {
             },
             {
               title: "How do bulk book orders work?",
-              description: "You can request bulk discounts for teams or conference attendees by contacting business@mediabymarcus.com with your quantities and event dates."
+              description: "You can request bulk discounts for teams or conference attendees by contacting marcusstephenson215@gmail.com with your quantities and event dates."
             },
             {
               title: "In what formats are the books available?",

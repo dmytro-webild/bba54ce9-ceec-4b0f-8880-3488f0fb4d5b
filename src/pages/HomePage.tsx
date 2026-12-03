@@ -222,7 +222,7 @@ export default function HomePage() {
           items={[
             {
               title: "How do I book Marcus Lee Stephenson for an event?",
-              description: "Send an email directly to business@mediabymarcus.com with your event details, location, and preferred dates for booking."
+              description: "Send an email directly to marcusstephenson215@gmail.com with your event details, location, and preferred dates for booking."
             },
             {
               title: "Does Marcus Lee Stephenson travel for international speaking?",
