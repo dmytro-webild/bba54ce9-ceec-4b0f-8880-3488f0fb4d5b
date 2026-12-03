@@ -39,7 +39,7 @@ export default function HomePage() {
             text: "Explore Books",
             href: "/books"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png?_wi=3"
           imageAlt="Marcus Lee Stephenson"
           marquee={[
             "For others, speaking is a lecture",
@@ -242,7 +242,7 @@ export default function HomePage() {
 
       <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact-form-portrait">
         <ContactFormPortrait
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png?_wi=4"
           imageAlt="Marcus Lee Stephenson"
           heavyTitle="Booking"
           serifTitle="Inquiries"
