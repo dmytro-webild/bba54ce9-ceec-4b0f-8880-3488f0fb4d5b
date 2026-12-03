@@ -111,7 +111,7 @@ const MetricsSignatureCount = ({
               className="flex min-w-0 flex-1 flex-col gap-[clamp(0.5rem,1vw,0.875rem)] [container-type:inline-size] lg:border-l lg:border-current/15 lg:px-[clamp(1rem,2vw,2rem)] lg:[&:nth-child(4n+1)]:border-l-0 lg:[&:nth-child(4n+1)]:pl-0"
             >
               <Count value={item.value} prefix={item.prefix} suffix={item.suffix} delay={0.15 + i * 0.1} />
-              <p className="text-[length:var(--text-small)] leading-[1.4] opacity-75 [overflow-wrap:anywhere]">{item.label}</p>
+              <p className="text-[length:var(--text-small)] leading-[1.4] opacity-75 [overflow-wrap:break-word]">{item.label}</p>
             </motion.li>
           ))}
         </ul>

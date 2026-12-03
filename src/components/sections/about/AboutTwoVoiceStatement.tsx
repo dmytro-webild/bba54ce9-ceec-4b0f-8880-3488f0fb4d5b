@@ -3,6 +3,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -48,13 +49,13 @@ const AboutTwoVoiceStatement = ({
             {label}
           </p>
         )}
-        <h2 aria-label={text} className="flex max-w-[18ch] flex-wrap justify-center gap-y-[0.04em] text-[length:var(--text-display)] leading-[0.92] [overflow-wrap:anywhere]">
+        <h2 aria-label={text} className="flex max-w-[18ch] flex-wrap justify-center gap-y-[0.04em] text-[length:var(--text-display)] leading-[0.92] [overflow-wrap:break-word]">
           {text.split(" ").map((word, i, words) => {
             const serif = marks.includes(clean(word));
             return (
               <div key={i} aria-hidden="true" className="max-w-full">
                 <ColorBlockReveal flow direction="right" colorClassName="bg-current" delay={i * 0.035} className="max-w-full" contentClassName={i < words.length - 1 ? "block pb-[0.08em] pr-[0.25em]" : "block pb-[0.08em]"}>
-                  <div className={serif ? "font-serif font-normal tracking-[-0.01em] opacity-85 [font-stretch:100%]" : undefined}>{word}</div>
+                  <div className={serif ? "font-serif font-normal tracking-[-0.01em] opacity-85 [font-stretch:100%]" : undefined}>{formatStephenson(word)}</div>
                 </ColorBlockReveal>
               </div>
             );

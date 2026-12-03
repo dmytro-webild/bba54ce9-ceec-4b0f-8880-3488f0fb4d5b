@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
+import { formatStephenson } from "@/utils/formatStephenson";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -67,7 +68,7 @@ const FaqTwoVoiceAccordion = ({
                   onClick={() => setOpen(isOpen ? null : index)}
                   className="flex w-full items-center justify-between gap-[var(--gap)] py-[clamp(1.25rem,2.2vw,1.75rem)] text-left"
                 >
-                  <h3 className="text-[length:var(--text-h3)] [overflow-wrap:anywhere]">{item.title}</h3>
+                  <h3 className="text-[length:var(--text-h3)] [overflow-wrap:break-word]">{formatStephenson(item.title)}</h3>
                   <div aria-hidden className={cn("relative grid size-10 shrink-0 place-items-center rounded-[var(--radius-button)] border border-border transition-transform duration-[0.6s] ease-[cubic-bezier(0.65,0.05,0,1)]", isOpen && "rotate-45")}>
                     <div className="absolute h-px w-3.5 bg-current" />
                     <div className="absolute h-3.5 w-px bg-current" />
@@ -83,7 +84,7 @@ const FaqTwoVoiceAccordion = ({
                       transition={{ duration: reduce ? 0 : 0.6, ease: EASE }}
                       className="overflow-hidden"
                     >
-                      <p className="max-w-[40rem] pb-[clamp(1.25rem,2.2vw,1.75rem)] pr-12 text-[length:var(--text-body-lg)] font-light leading-[1.5] text-muted-foreground">{item.description}</p>
+                      <p className="max-w-[40rem] pb-[clamp(1.25rem,2.2vw,1.75rem)] pr-12 text-[length:var(--text-body-lg)] font-light leading-[1.5] text-muted-foreground">{formatStephenson(item.description)}</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
