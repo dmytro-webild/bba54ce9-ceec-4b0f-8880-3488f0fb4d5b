@@ -9,7 +9,7 @@ import { MotionMedia } from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type HeroButton = { text: string; href: string };
+type HeroButton = { text: string; href: string; target?: string };
 
 type HeroShrinkSignedCardProps = {
   eyebrow?: string;
@@ -17,6 +17,7 @@ type HeroShrinkSignedCardProps = {
   serifTitle?: string;
   primaryButton?: HeroButton;
   secondaryButton?: HeroButton;
+  watchButton?: HeroButton;
   imageSrc?: string;
   imageAlt?: string;
   marquee?: string[];
@@ -64,6 +65,7 @@ const HeroShrinkSignedCard = ({
   serifTitle = "Founder and pilot",
   primaryButton = { text: "Business enquiries", href: "#contact" },
   secondaryButton,
+  watchButton,
   imageSrc = "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "Portrait of the founder",
   marquee = ["For others, service is a challenge", "For us, it is a promise we keep"],
@@ -169,16 +171,31 @@ const HeroShrinkSignedCard = ({
                 </ColorBlockReveal>
               )}
             </div>
-            {(primaryButton || secondaryButton) && (
+            {(primaryButton || secondaryButton || watchButton) && (
               <motion.div
                 initial={reduce ? false : { opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay + 0.5 }}
                 className="flex flex-wrap items-center gap-3 lg:shrink-0 lg:pb-[0.4rem]"
               >
+                {watchButton && (
+                  <div className="flex">
+                    <a
+                      href={watchButton.href}
+                      target={watchButton.target ?? "_blank"}
+                      rel="noopener noreferrer"
+                      className="btn-primary flex items-center gap-2"
+                    >
+                      <svg className="size-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                      </svg>
+                      <span>{watchButton.text}</span>
+                    </a>
+                  </div>
+                )}
                 {primaryButton && (
                   <div className="flex">
-                    <CharacterStaggerButton unstyled text={primaryButton.text} href={primaryButton.href} className="btn-primary" />
+                    <CharacterStaggerButton unstyled text={primaryButton.text} href={primaryButton.href} className="btn-secondary" />
                   </div>
                 )}
                 {secondaryButton && (

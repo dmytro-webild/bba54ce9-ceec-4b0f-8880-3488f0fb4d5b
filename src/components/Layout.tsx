@@ -82,7 +82,7 @@ export default function Layout() {
           socials={[
             {
               label: "YouTube",
-              href: "https://youtube.com/iammarcusleestephenson"
+              href: "https://www.youtube.com/@iammarcusleestephenson"
             },
             {
               label: "LinkedIn",

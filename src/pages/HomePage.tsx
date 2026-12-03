@@ -26,6 +26,10 @@ export default function HomePage() {
           eyebrow="Author, Speaker & Host"
           title="Marcus Stephenson"
           serifTitle="Author, podcast host & speaker"
+          watchButton={{
+            text: "Watch on YouTube",
+            href: "https://www.youtube.com/@iammarcusleestephenson"
+          }}
           primaryButton={{
             text: "Listen to podcast",
             href: "#metrics-signature-count"
@@ -220,7 +224,7 @@ export default function HomePage() {
             },
             {
               title: "Where can I stream or watch the podcast?",
-              description: "You can watch full video episodes on YouTube at youtube.com/iammarcusleestephenson and listen on all major audio platforms."
+              description: "You can watch full video episodes on YouTube at https://www.youtube.com/@iammarcusleestephenson and listen on all major audio platforms."
             }
           ]}
         />
