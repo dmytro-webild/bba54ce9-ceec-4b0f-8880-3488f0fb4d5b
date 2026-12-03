@@ -1,5 +1,6 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
+import BooksShowcase from "@/components/sections/books/BooksShowcase";
 import SocialProofPressCollage from "@/components/sections/social-proof/SocialProofPressCollage";
 import MetricsSignatureCount from "@/components/sections/metrics/MetricsSignatureCount";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
@@ -16,7 +17,7 @@ export default function HomePage() {
       />
 
       <LoaderMonogramDraw
-        label="Marcus Stephenson"
+        label="Marcus Lee Stephenson"
         onComplete={() => {}}
       />
 
@@ -24,7 +25,7 @@ export default function HomePage() {
         <HeroShrinkSignedCard
           introDelay={2.6}
           eyebrow="Author, Speaker & Host"
-          title="Marcus Stephenson"
+          title="Marcus Lee Stephenson"
           serifTitle="Author, podcast host & speaker"
           watchButton={{
             text: "Watch on YouTube",
@@ -35,8 +36,8 @@ export default function HomePage() {
             href: "#metrics-signature-count"
           }}
           secondaryButton={{
-            text: "Book for speaking",
-            href: "#contact-form-portrait"
+            text: "Explore Books",
+            href: "/books"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/stylish-empty-desk-high-end-loft-apartment-workspace_482257-120187.jpg"
           imageAlt="modern office desk with laptop"
@@ -59,12 +60,21 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="books" data-webild-section="BooksShowcase" data-webild-section-id="BooksShowcase-1" data-section="books">
+        <BooksShowcase
+          label="Author Showcase"
+          titleHeavy="Featured"
+          titleSerif="Books & Guides"
+          description="Transformative publications on authentic leadership, media influence, and executive storytelling by Marcus Lee Stephenson."
+        />
+      </div>
+
       <div id="social-proof" data-webild-section="SocialProofPressCollage" data-webild-section-id="SocialProofPressCollage-1" data-section="social-proof">
         <SocialProofPressCollage
           label="As Featured In"
           titleHeavy="Keynote"
           titleSerif="Presence"
-          text="Marcus Stephenson brings high-impact keynotes and media leadership to global platforms, top podcast networks, and executive conferences nationwide."
+          text="Marcus Lee Stephenson brings high-impact keynotes and media leadership to global platforms, top podcast networks, and executive conferences nationwide."
           buttonText="Book Keynote"
           buttonHref="#contact-form-portrait"
           covers={[
@@ -91,7 +101,7 @@ export default function HomePage() {
           ]}
           partnersHeavy="Trusted"
           partnersSerif="Networks"
-          partnersText="Organizations, media platforms, and leadership networks Marcus has worked with to share impactful insights."
+          partnersText="Organizations, media platforms, and leadership networks Marcus Lee Stephenson has worked with to share impactful insights."
           logos={[
             {
               name: "Nexus Media"
@@ -140,7 +150,7 @@ export default function HomePage() {
               label: "Keynote speaking events"
             }
           ]}
-          ariaLabel="Marcus Stephenson statistics and reach metrics"
+          ariaLabel="Marcus Lee Stephenson statistics and reach metrics"
         />
       </div>
 
@@ -211,11 +221,11 @@ export default function HomePage() {
           linkText="Get in touch"
           items={[
             {
-              title: "How do I book Marcus for an event?",
+              title: "How do I book Marcus Lee Stephenson for an event?",
               description: "Send an email directly to business@mediabymarcus.com with your event details, location, and preferred dates for booking."
             },
             {
-              title: "Does Marcus travel for international speaking?",
+              title: "Does Marcus Lee Stephenson travel for international speaking?",
               description: "Yes. Marcus travels globally for keynote speeches, corporate workshops, executive panels, and leadership retreats."
             },
             {
@@ -261,7 +271,7 @@ export default function HomePage() {
             }
           ]}
           submitText="Send Message"
-          successText="Thank you. Marcus will respond within two business days."
+          successText="Thank you. Marcus Lee Stephenson will respond within two business days."
           sendingText="Sending..."
           errorText="Something went wrong. Please try again."
         />
