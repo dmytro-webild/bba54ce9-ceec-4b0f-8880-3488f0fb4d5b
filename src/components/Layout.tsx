@@ -1,0 +1,116 @@
+import { Outlet } from "react-router-dom";
+import NavbarMonogramSilver from "@/components/navbars/NavbarMonogramSilver";
+import FooterTabPanel from "@/components/sections/footer/FooterTabPanel";
+
+export default function Layout() {
+  return (
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="silver" data-card="filled" data-pattern="contour">
+      <header data-webild-section="Header">
+        <NavbarMonogramSilver
+          brand="Marcus Stephenson"
+          navItems={[
+            {
+              name: "About",
+              href: "#about"
+            },
+            {
+              name: "Media & Speaking",
+              href: "#social-proof"
+            },
+            {
+              name: "Reach & Impact",
+              href: "#metrics-signature-count"
+            },
+            {
+              name: "Endorsements",
+              href: "#testimonial"
+            },
+            {
+              name: "Booking FAQ",
+              href: "#faq-two-voice-accordion"
+            }
+          ]}
+          primaryButton={{
+            text: "Book Keynote",
+            href: "#contact-form-portrait"
+          }}
+          contact={[
+            {
+              label: "business@mediabymarcus.com",
+              href: "mailto:business@mediabymarcus.com"
+            },
+            {
+              label: "+1 (310) 844-7120",
+              href: "tel:+13108447120"
+            },
+            {
+              label: "Los Angeles, CA",
+              href: "#contact-form-portrait"
+            }
+          ]}
+        />
+      </header>
+      <main className="flex-grow" data-button="silver" data-card="filled" data-pattern="contour">
+        <Outlet />
+      </main>
+      <footer data-webild-section="Footer" data-section="footer">
+        <FooterTabPanel
+          titleHeavy="Stories & insights"
+          titleSerif="with impact."
+          imageSrc="https://img.b2bpic.net/free-photo/grey-haired-male-copy-space-background_23-2148401489.jpg"
+          imageAlt="Marcus Stephenson speaking portrait"
+          pagesTitle="Navigation"
+          pages={[
+            {
+              label: "Home",
+              href: "#hero"
+            },
+            {
+              label: "About Marcus",
+              href: "#about"
+            },
+            {
+              label: "Keynotes & Reach",
+              href: "#metrics-signature-count"
+            },
+            {
+              label: "Get In Touch",
+              href: "#contact-form-portrait"
+            }
+          ]}
+          socialsTitle="Connect with Marcus"
+          socials={[
+            {
+              label: "YouTube",
+              href: "https://youtube.com/iammarcusleestephenson"
+            },
+            {
+              label: "LinkedIn",
+              href: "#"
+            },
+            {
+              label: "X",
+              href: "#"
+            },
+            {
+              label: "Instagram",
+              href: "#"
+            }
+          ]}
+          buttonText="Email Marcus"
+          buttonHref="mailto:business@mediabymarcus.com"
+          legal={[
+            {
+              label: "Privacy Policy",
+              href: "#"
+            },
+            {
+              label: "Terms of Service",
+              href: "#"
+            }
+          ]}
+        />
+      </footer>
+    </div>
+  );
+}
