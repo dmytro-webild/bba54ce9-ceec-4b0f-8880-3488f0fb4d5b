@@ -12,13 +12,17 @@ interface CharacterStaggerButtonProps {
   className?: string;
   unstyled?: boolean;
   onClick?: () => void;
+  target?: string;
+  rel?: string;
 }
 
-const CharacterStaggerButton = ({ text = "Staggering Button", href = "#", stagger = 0.01, className, unstyled = false, onClick }: CharacterStaggerButtonProps) => (
+const CharacterStaggerButton = ({ text = "Staggering Button", href = "#", stagger = 0.01, className, unstyled = false, onClick, target, rel }: CharacterStaggerButtonProps) => (
   <a
     href={href}
     aria-label={text}
     onClick={onClick}
+    target={target || (href.startsWith("http") ? "_blank" : undefined)}
+    rel={rel || (href.startsWith("http") ? "noopener noreferrer" : undefined)}
     className={cn(
       unstyled
         ? "group relative no-underline"
