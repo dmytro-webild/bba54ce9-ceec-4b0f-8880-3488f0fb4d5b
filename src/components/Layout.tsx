@@ -7,32 +7,36 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="silver" data-card="filled" data-pattern="contour">
       <header data-webild-section="Header">
         <NavbarMonogramSilver
-          brand="Marcus Stephenson"
+          brand="Marcus Lee Stephenson"
           navItems={[
             {
               name: "About",
-              href: "#about"
+              href: "/#about"
+            },
+            {
+              name: "Books",
+              href: "/books"
             },
             {
               name: "Media & Speaking",
-              href: "#social-proof"
+              href: "/#social-proof"
             },
             {
               name: "Reach & Impact",
-              href: "#metrics-signature-count"
+              href: "/#metrics-signature-count"
             },
             {
               name: "Endorsements",
-              href: "#testimonial"
+              href: "/#testimonial"
             },
             {
               name: "Booking FAQ",
-              href: "#faq-two-voice-accordion"
+              href: "/#faq-two-voice-accordion"
             }
           ]}
           primaryButton={{
             text: "Book Keynote",
-            href: "#contact-form-portrait"
+            href: "/#contact-form-portrait"
           }}
           contact={[
             {
@@ -45,7 +49,7 @@ export default function Layout() {
             },
             {
               label: "Los Angeles, CA",
-              href: "#contact-form-portrait"
+              href: "/#contact-form-portrait"
             }
           ]}
         />
@@ -58,43 +62,51 @@ export default function Layout() {
           titleHeavy="Stories & insights"
           titleSerif="with impact."
           imageSrc="https://img.b2bpic.net/free-photo/grey-haired-male-copy-space-background_23-2148401489.jpg"
-          imageAlt="Marcus Stephenson speaking portrait"
+          imageAlt="Marcus Lee Stephenson speaking portrait"
           pagesTitle="Navigation"
           pages={[
             {
               label: "Home",
-              href: "#hero"
+              href: "/"
+            },
+            {
+              label: "Books",
+              href: "/books"
             },
             {
               label: "About Marcus",
-              href: "#about"
+              href: "/#about"
             },
             {
               label: "Keynotes & Reach",
-              href: "#metrics-signature-count"
+              href: "/#metrics-signature-count"
             },
             {
               label: "Get In Touch",
-              href: "#contact-form-portrait"
+              href: "/#contact-form-portrait"
             }
           ]}
           socialsTitle="Connect with Marcus"
           socials={[
             {
-              label: "YouTube",
-              href: "https://www.youtube.com/@iammarcusleestephenson"
-            },
-            {
               label: "LinkedIn",
-              href: "#"
-            },
-            {
-              label: "X",
-              href: "#"
+              href: "https://www.linkedin.com/in/marcuslstephenson/"
             },
             {
               label: "Instagram",
-              href: "#"
+              href: "https://instagram.com/iammarcusleestephenson"
+            },
+            {
+              label: "Facebook Show",
+              href: "https://www.facebook.com/MarcusLeeStephensonShow/"
+            },
+            {
+              label: "Facebook Official",
+              href: "https://www.facebook.com/MarcusLeeStephenson/"
+            },
+            {
+              label: "YouTube",
+              href: "https://www.youtube.com/@iammarcusleestephenson"
             }
           ]}
           buttonText="Email Marcus"
