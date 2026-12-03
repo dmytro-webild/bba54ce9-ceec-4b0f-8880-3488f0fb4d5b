@@ -61,7 +61,7 @@ export default function Layout() {
         <FooterTabPanel
           titleHeavy="Stories & insights"
           titleSerif="with impact."
-          imageSrc="https://img.b2bpic.net/free-photo/grey-haired-male-copy-space-background_23-2148401489.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796335480481-gnxa4uov.png"
           imageAlt="Marcus Lee Stephenson speaking portrait"
           pagesTitle="Navigation"
           pages={[
