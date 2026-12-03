@@ -55,7 +55,7 @@ const DEFAULT_BOOKS: BookItem[] = [
     formats: ["Hardcover", "Paperback", "Audiobook", "eBook"],
     purchaseUrl: "https://www.barnesandnoble.com/w/finding-my-brother-marcus-lee-stephenson/1150792787?ean=9798182516884",
     purchaseLabel: "Explore the Book",
-    secondaryUrl: "/#contact-form-portrait",
+    secondaryUrl: "mailto:marcusstephenson215@gmail.com",
     secondaryLabel: "Book Marcus to Speak"
   },
   {
@@ -73,7 +73,7 @@ const DEFAULT_BOOKS: BookItem[] = [
       "Scaling Digital Content into Cultural Influence"
     ],
     formats: ["Hardcover", "Paperback", "Digital Edition"],
-    purchaseUrl: "/#contact-form-portrait",
+    purchaseUrl: "mailto:marcusstephenson215@gmail.com",
     purchaseLabel: "Order Book / Info"
   },
   {
@@ -91,7 +91,7 @@ const DEFAULT_BOOKS: BookItem[] = [
       "Building a Sustainable Personal & Brand Legacy"
     ],
     formats: ["Hardcover", "Audiobook", "Signed Collector's Edition"],
-    purchaseUrl: "/#contact-form-portrait",
+    purchaseUrl: "mailto:marcusstephenson215@gmail.com",
     purchaseLabel: "Order Book / Info"
   }
 ];
@@ -105,7 +105,7 @@ export default function BooksShowcase({
   bulkTitle = "Order Books for Your Event or Team",
   bulkDescription = "Bring Marcus Lee Stephenson's books to your next keynote summit, corporate retreat, or executive workshop. Signed copy bundles and bulk event discounts available.",
   bulkButtonText = "Request Bulk Order & Signed Copies",
-  bulkButtonHref = "/#contact-form-portrait",
+  bulkButtonHref = "mailto:marcusstephenson215@gmail.com",
   className
 }: BooksShowcaseProps) {
   const reduce = useReducedMotion();

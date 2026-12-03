@@ -40,8 +40,8 @@ export default function Layout() {
           }}
           contact={[
             {
-              label: "business@mediabymarcus.com",
-              href: "mailto:business@mediabymarcus.com"
+              label: "marcusstephenson215@gmail.com",
+              href: "mailto:marcusstephenson215@gmail.com"
             },
             {
               label: "+1 (310) 844-7120",
@@ -110,7 +110,7 @@ export default function Layout() {
             }
           ]}
           buttonText="Email Marcus"
-          buttonHref="mailto:business@mediabymarcus.com"
+          buttonHref="mailto:marcusstephenson215@gmail.com"
           legal={[
             {
               label: "Privacy Policy",
