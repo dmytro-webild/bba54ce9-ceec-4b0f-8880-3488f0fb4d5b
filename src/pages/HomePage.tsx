@@ -24,6 +24,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796347360796-cwmw8hk9.png"
+          logoAlt="MediaByMarcus.com"
           eyebrow="Author, Speaker & Host"
           title="Marcus Lee Stephenson"
           serifTitle="Author, podcast host & speaker"
