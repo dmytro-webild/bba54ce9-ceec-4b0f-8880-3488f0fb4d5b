@@ -60,24 +60,6 @@ const DEFAULT_BOOKS: BookItem[] = [
     secondaryLabel: "Book Marcus to Speak"
   },
   {
-    id: "media-by-design",
-    title: "Media by Design",
-    subtitle: "Crafting Stories That Move Markets",
-    badge: "Industry Favorite",
-    description:
-      "Inside the playbook of modern media creation. Marcus shares battle-tested storytelling strategies and broadcasting frameworks to help creators, podcast hosts, and visionary brands capture attention and build dedicated movements.",
-    coverImage: "https://img.b2bpic.net/free-vector/abstract-poster-template-set-with-gradient-circles_354956-1231.jpg",
-    coverAlt: "Abstract poster template set with gradient circles",
-    highlights: [
-      "High-Impact Audio & Video Production Frameworks",
-      "Audience Retention & Community Building",
-      "Scaling Digital Content into Cultural Influence"
-    ],
-    formats: ["Hardcover", "Paperback", "Digital Edition"],
-    purchaseUrl: "mailto:marcusstephenson215@gmail.com",
-    purchaseLabel: "Order Book / Info"
-  },
-  {
     id: "voices-of-influence",
     title: "Voices of Influence",
     subtitle: "Conversations on Leadership & Legacy",
