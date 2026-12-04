@@ -20,7 +20,7 @@ export default function BooksPage() {
             </p>
           </ColorBlockReveal>
 
-          <JetexTitle heavy="BOOKS BY" serif="Marcus Lee Stephenson" align="center" className="text-[length:calc(var(--text-display)*1.1)]" />
+          <JetexTitle heavy="BOOKS BY" serif="Marcus Lee Stephenson" align="center" className="text-[length:clamp(1.85rem,1.15rem+3.1vw,3.85rem)]" />
 
           <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[58ch] text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
             {formatStephenson("Explore written works, executive frameworks, and industry guides by Marcus Lee Stephenson crafted for leaders, creators, and media innovators.")}
