@@ -60,22 +60,24 @@ const DEFAULT_BOOKS: BookItem[] = [
     secondaryLabel: "Book Marcus to Speak"
   },
   {
-    id: "voices-of-influence",
-    title: "Voices of Influence",
-    subtitle: "Conversations on Leadership & Legacy",
+    id: "being-reinvented",
+    title: "Being Reinvented",
+    subtitle: "God's Timing",
     badge: "New Release",
     description:
-      "A curated compilation of pivotal lessons, strategic breakthroughs, and candid reflections distilled from over 150+ high-profile interviews with world-class CEOs, founders, and media pioneers hosted by Marcus Lee Stephenson.",
-    coverImage: "https://img.b2bpic.net/free-vector/quote-card-black-background_53876-116051.jpg",
-    coverAlt: "Quote card on black background",
+      "Your pain was not the end. It was the beginning of who you were meant to become.\n\nIn Being Reinvented: God's Timing, Marcus Lee Stephenson delivers a powerful roadmap for spiritual growth, personal transformation, and executive resilience. Distilled from pivotal life crossroads and over 150+ high-profile leadership conversations, this book empowers readers to embrace change, trust divine timing, and build a lasting personal legacy.",
+    coverImage: "https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796361434171-q4um5pjq.jpg",
+    coverAlt: "Being Reinvented: God's Timing by Marcus Lee Stephenson",
     highlights: [
-      "Key Lessons from 150+ Top Industry Leaders",
-      "Navigating Critical Strategic Crossroads",
+      "Transforming Pain & Adversity into Purpose",
+      "Navigating Critical Strategic & Personal Crossroads",
       "Building a Sustainable Personal & Brand Legacy"
     ],
-    formats: ["Hardcover", "Audiobook", "Signed Collector's Edition"],
+    formats: ["Hardcover", "Paperback", "Audiobook", "eBook"],
     purchaseUrl: "mailto:marcusstephenson215@gmail.com",
-    purchaseLabel: "Order Book / Info"
+    purchaseLabel: "Order Book / Info",
+    secondaryUrl: "mailto:marcusstephenson215@gmail.com",
+    secondaryLabel: "Book Marcus to Speak"
   }
 ];
 
