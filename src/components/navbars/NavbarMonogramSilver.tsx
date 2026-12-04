@@ -113,7 +113,7 @@ const NavbarMonogramSilver = ({
         )}
       >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} decoding="async" className="h-[2.5rem] w-auto max-w-[10rem] object-contain" />
+          <img src={logoSrc} alt={brand} decoding="async" className="h-[2.5rem] w-auto max-w-[10rem] object-contain mix-blend-screen" />
         ) : (
           <svg aria-hidden="true" viewBox="0 0 100 100" fill="none" className="size-[2.75rem]">
             {monogram.map((d, i) => (
