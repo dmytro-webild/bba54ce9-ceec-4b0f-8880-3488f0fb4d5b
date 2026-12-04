@@ -1,4 +1,4 @@
-import { ExternalLink, Headphones, Radio, Mic, Music, Volume2, Globe, Rss, RotateCw, Sparkles, Share2, PlayCircle, Disc } from "lucide-react";
+import { ExternalLink, Headphones, Radio, Mic, Music, Volume2, Globe, Rss, RotateCw, Sparkles, Share2, PlayCircle, Disc, Heart } from "lucide-react";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 
 export interface PodcastPlatform {
@@ -26,6 +26,14 @@ const PODCAST_PLATFORMS: PodcastPlatform[] = [
     icon: Music,
     accentColor: "from-emerald-500/20 to-green-500/10 border-emerald-500/30",
     badge: "Popular",
+  },
+  {
+    name: "iHeartRadio",
+    url: "https://www.iheart.com/podcast/1333-the-marcus-lee-stephenson-302635203/",
+    description: "Stream episodes directly on iHeartRadio across mobile, web, and smart audio devices.",
+    icon: Heart,
+    accentColor: "from-rose-500/20 to-red-500/10 border-rose-500/30",
+    badge: "Trending",
   },
   {
     name: "Amazon Music",

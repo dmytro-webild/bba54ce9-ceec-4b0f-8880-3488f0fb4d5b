@@ -52,7 +52,7 @@ export default function PodcastPage() {
               label: "Downloads & Streams"
             },
             {
-              value: 13,
+              value: 14,
               suffix: " Platforms",
               label: "Available Worldwide"
             }
@@ -71,7 +71,7 @@ export default function PodcastPage() {
           items={[
             {
               title: "Where can I listen to The Marcus Lee Stephenson Show?",
-              description: "You can listen on Apple Podcasts, Spotify, Amazon Music, Overcast, Pocket Casts, Castbox, Podcast Addict, Podcast Index, Castamatic, Curiocaster, Podcast Guru, PodLP, and Podverse."
+              description: "You can listen on Apple Podcasts, Spotify, iHeartRadio, Amazon Music, Overcast, Pocket Casts, Castbox, Podcast Addict, Podcast Index, Castamatic, Curiocaster, Podcast Guru, PodLP, and Podverse."
             },
             {
               title: "How often are new episodes released?",
