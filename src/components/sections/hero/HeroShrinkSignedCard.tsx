@@ -139,10 +139,8 @@ const HeroShrinkSignedCard = ({
           <motion.div aria-hidden="true" style={{ opacity: shade }} className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
           {logoSrc ? (
             <motion.div
-              initial={reduce ? false : { opacity: 0, scale: 0.92 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 1.2, ease: EXPO_OUT, delay: introDelay + 0.3 }}
-              className="absolute left-1/2 top-[44%] -translate-x-1/2 -translate-y-1/2 z-20 w-[82%] max-w-[520px] pointer-events-none p-4 flex justify-center items-center"
+              style={{ opacity: reduce ? 1 : draw }}
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[82%] max-w-[520px] pointer-events-none p-4 flex justify-center items-center"
             >
               <img
                 src={logoSrc}
