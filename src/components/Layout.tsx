@@ -11,6 +11,10 @@ export default function Layout() {
           logoSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796346049023-r7jmmg0y.png"
           navItems={[
             {
+              name: "Listen to Podcast",
+              href: "/podcast"
+            },
+            {
               name: "About",
               href: "/#about"
             },
@@ -69,6 +73,10 @@ export default function Layout() {
             {
               label: "Home",
               href: "/"
+            },
+            {
+              label: "Listen to Podcast",
+              href: "/podcast"
             },
             {
               label: "Books",

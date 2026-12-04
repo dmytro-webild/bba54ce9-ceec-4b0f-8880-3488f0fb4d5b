@@ -35,7 +35,7 @@ export default function HomePage() {
           }}
           primaryButton={{
             text: "Listen to podcast",
-            href: "#metrics-signature-count"
+            href: "/podcast"
           }}
           secondaryButton={{
             text: "Explore Books",
