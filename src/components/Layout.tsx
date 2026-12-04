@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarMonogramSilver
           brand="Marcus Lee Stephenson"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796345755810-ydheyovp.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MynWtiFJJdcvQrBcs9knovBfeR/uploaded-1796346049023-r7jmmg0y.png"
           navItems={[
             {
               name: "About",
