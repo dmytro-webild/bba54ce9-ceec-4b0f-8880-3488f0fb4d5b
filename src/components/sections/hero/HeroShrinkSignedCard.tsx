@@ -163,7 +163,7 @@ const HeroShrinkSignedCard = ({
                 </ColorBlockReveal>
               )}
               {title && (
-                <JetexTitle as="h1" heavy={title} delay={introDelay + 0.25} inViewMargin="0px" className="text-balance text-[length:calc(var(--text-display)*1.2)] leading-[0.86]" />
+                <JetexTitle as="h1" heavy={title} delay={introDelay + 0.25} inViewMargin="0px" className="text-balance text-[length:clamp(1.85rem,1.15rem+3.1vw,3.85rem)] leading-[0.88]" />
               )}
               {serifTitle && (
                 <ColorBlockReveal flow direction="right" colorClassName="bg-current" delay={introDelay + 0.4} inViewMargin="0px" className="mt-[clamp(0.5rem,1.2vw,1rem)] w-fit max-w-full pb-[0.1em]">

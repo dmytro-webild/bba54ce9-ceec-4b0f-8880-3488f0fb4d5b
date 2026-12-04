@@ -121,7 +121,7 @@ export default function BooksShowcase({
               {label}
             </p>
           )}
-          <JetexTitle heavy={titleHeavy} serif={titleSerif} align="center" className="text-[length:var(--text-display)]" />
+          <JetexTitle heavy={titleHeavy} serif={titleSerif} align="center" className="text-[length:clamp(1.85rem,1.15rem+3.1vw,3.85rem)]" />
           {description && (
             <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[54ch] text-[length:var(--text-body)] text-muted-foreground">
               {formatStephenson(description)}
