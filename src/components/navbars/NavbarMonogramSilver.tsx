@@ -109,11 +109,11 @@ const NavbarMonogramSilver = ({
         data-nav-chrome
         className={cn(
           "fixed left-[var(--gutter)] top-[1rem] z-[80] flex h-[3rem] items-center transition-colors duration-500 lg:left-[1rem]",
-          open ? "text-deep-foreground" : light.logo ? "text-secondary-foreground" : "text-foreground mix-blend-difference",
+          open ? "text-deep-foreground" : light.logo ? "text-secondary-foreground" : logoSrc ? "text-foreground" : "text-foreground mix-blend-difference",
         )}
       >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} decoding="async" className="h-[2.5rem] w-auto max-w-[8rem] object-contain" />
+          <img src={logoSrc} alt={brand} decoding="async" className="h-[2.5rem] w-auto max-w-[10rem] object-contain" />
         ) : (
           <svg aria-hidden="true" viewBox="0 0 100 100" fill="none" className="size-[2.75rem]">
             {monogram.map((d, i) => (

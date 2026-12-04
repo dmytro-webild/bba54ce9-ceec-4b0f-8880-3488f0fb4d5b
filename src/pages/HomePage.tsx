@@ -50,7 +50,7 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
         <AboutTwoVoiceStatement
-          monogram="MS"
+          monogram="MLS"
           label="The Journey"
           text="Leadership is about empowering everyone standing behind you to excel."
           serifWords={[
@@ -156,7 +156,7 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
-          monogram="Media By Marcus"
+          monogram="The Marcus Lee Stephenson Show"
           heavyTitle="Client"
           serifTitle="And Listener Feedback"
           items={[
@@ -168,7 +168,7 @@ export default function HomePage() {
               imageAlt: "Studio portrait of serious, bearded male dressed in a suit."
             },
             {
-              quote: "The Media By Marcus podcast is required listening for our strategy group every single week.",
+              quote: "The Marcus Lee Stephenson Show podcast is required listening for our strategy group every single week.",
               name: "Priya Morales",
               role: "Head of Strategy, Vision Labs",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-young-business-person-doing-internship_23-2149305400.jpg",
@@ -229,7 +229,7 @@ export default function HomePage() {
               description: "Yes. Marcus travels globally for keynote speeches, corporate workshops, executive panels, and leadership retreats."
             },
             {
-              title: "Can I pitch a guest for Media By Marcus?",
+              title: "Can I pitch a guest for The Marcus Lee Stephenson Show?",
               description: "Pitches are welcome for industry leaders and founders with actionable stories in media, leadership, and management."
             },
             {
