@@ -22,6 +22,8 @@ type HeroShrinkSignedCardProps = {
   imageAlt?: string;
   marquee?: string[];
   signaturePaths?: string[];
+  logoSrc?: string;
+  logoAlt?: string;
   introDelay?: number;
   ariaLabel?: string;
   className?: string;
@@ -70,6 +72,8 @@ const HeroShrinkSignedCard = ({
   imageAlt = "Marcus Lee Stephenson",
   marquee = ["For others, service is a challenge", "For us, it is a promise we keep"],
   signaturePaths = DEFAULT_SIGNATURE,
+  logoSrc,
+  logoAlt,
   introDelay = 0,
   ariaLabel = "Introduction",
   className,
@@ -133,21 +137,36 @@ const HeroShrinkSignedCard = ({
             className="absolute inset-0 size-full object-cover object-[50%_30%]"
           />
           <motion.div aria-hidden="true" style={{ opacity: shade }} className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
-          {signaturePaths.length > 0 && (
-            <svg aria-hidden="true" viewBox="0 0 400 120" fill="none" className="absolute left-1/2 top-1/2 w-[84%] -translate-x-1/2 -translate-y-1/2 text-white">
-              {signaturePaths.map((d, i) => (
-                <motion.path
-                  key={i}
-                  d={d}
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  vectorEffect="non-scaling-stroke"
-                  style={{ pathLength: draw, opacity: draw }}
-                />
-              ))}
-            </svg>
+          {logoSrc ? (
+            <motion.div
+              initial={reduce ? false : { opacity: 0, scale: 0.92 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1.2, ease: EXPO_OUT, delay: introDelay + 0.3 }}
+              className="absolute left-1/2 top-[44%] -translate-x-1/2 -translate-y-1/2 z-20 w-[82%] max-w-[520px] pointer-events-none p-4 flex justify-center items-center"
+            >
+              <img
+                src={logoSrc}
+                alt={logoAlt || title || "MediaByMarcus Logo"}
+                className="w-full h-auto max-h-[170px] md:max-h-[220px] object-contain filter drop-shadow-[0_12px_32px_rgba(0,0,0,0.85)]"
+              />
+            </motion.div>
+          ) : (
+            signaturePaths.length > 0 && (
+              <svg aria-hidden="true" viewBox="0 0 400 120" fill="none" className="absolute left-1/2 top-1/2 w-[84%] -translate-x-1/2 -translate-y-1/2 text-white">
+                {signaturePaths.map((d, i) => (
+                  <motion.path
+                    key={i}
+                    d={d}
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    vectorEffect="non-scaling-stroke"
+                    style={{ pathLength: draw, opacity: draw }}
+                  />
+                ))}
+              </svg>
+            )
           )}
         </motion.div>
 
